@@ -83,8 +83,8 @@ api.registerSkill(
 
 Check out these real projects for inspiration:
 
-- [**Improved Skills**](https://github.com/lucmadev/openRPG-improved-skills) — Addon that adds extra conditions and effects to openRPG
-- [**Procedural Dungeons**](https://github.com/lucmadev/openRPG-procedural-dungeons) — Procedural dungeons using openRPG's Party system
+- [**Improved Skills**](https://github.com/lucmadev/Improved-Skills) — Addon that adds extra conditions and effects to openRPG
+- [**Procedural Dungeons**](https://github.com/lucmadev/Procedural-Dungeons) — Procedural dungeons using openRPG's Party system
 
 ## Project structure
 
