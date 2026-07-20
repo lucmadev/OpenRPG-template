@@ -1,0 +1,10 @@
+name: OpenRPG-template
+version: '${version}'
+
+main: org.lucma.openRPGTemplate.OpenRPGTemplate
+paper-plugin-loader: org.lucma.openRPGTemplate.OpenRPGTemplateLoader
+api-version: '26.2'
+load: POSTWORLD
+
+authors: [ Lucma ]
+website: https://github.com/lucmadev
